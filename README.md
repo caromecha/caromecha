@@ -21,9 +21,11 @@ A little bit about me:
 
 🌠 2026 Summer project: [Model-Independent Cosmology in the Era of Precision Data](https://www.royalholloway.ac.uk/research-and-education/departments-and-schools/physics/physics-events/events-archive/2025-10-29-particle-physics-and-astronomy-seminar-model-independent-cosmology-in-the-era-of-precision-data/) 
 
-🔭 MSc in Astrophysics from QMUL; MSc dissertation "*Modelling and Observations of Phosphorus-bearing Molecules in Protoplanetary Discs with DALI*" 
+🔭 MSc in Astrophysics from QMUL
 
-🪐 BSc in Physics with Astrophysics from KCL; BSc dissertation "*Radio Observations of the Milky Way Rotation Curve with the Neutral Hydrogen Spectral Line*"
+🪐 BSc in Physics with Astrophysics from KCL
+
+For the rest, **check out my CV [here](https://caromecha.github.io/cmgl_cv/)!**
 
 
 *******************************************
