@@ -30,7 +30,7 @@ For the rest, **check out my CV [here](https://caromecha.github.io/cmgl_cv/)!**
 
 *******************************************
 
-- I'm currently working on: publishing my MSc dissertation, Ariel Hackathon 2026
+- I'm currently working on: publishing my MSc dissertation
 - I'm currently learning: [IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science?edocomorp=ibmdatascience10&ranMID=40328&ranEAID=vedj0cWlu2Y&ranSiteID=vedj0cWlu2Y-TjGmQCrDiGFAJqggSVvq.g&siteID=vedj0cWlu2Y-TjGmQCrDiGFAJqggSVvq.g&utm_medium=sem&utm_source=gg&utm_campaign=b2c_emea_x_multi_purchase_career-academy_cx_dr_bau_gg_pmax_x_gb_en_m_hyb_26-01_ga4-purchase-event&campaignid=23483146766&adgroupid=&device=c&keyword=&matchtype=&network=x&devicemodel=&creativeid=&assetgroupid=6662239044&targetid=&extensionid=&placement=&gad_source=1&gad_campaignid=23478106281&gbraid=0AAAAADdKX6YjPikLj4nhjz0gqR7BIad3u&gclid=CjwKCAiA2PrMBhA4EiwAwpHyC7yBax6M8zQAx6Tf6FsvldPUiSXvmUj3EKiW4xqC4nfefBo4CBAbwRoCYP8QAvD_BwE#courses) (~ 180 hours)
 
 If you want to connect with me, feel free to send me an email on: garcialopez.carolinam@gmail.com
