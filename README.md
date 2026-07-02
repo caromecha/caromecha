@@ -19,6 +19,8 @@ I'm an Astrophysics master's graduate, interested in applying ML to physics 🌌
 
 A little bit about me:
 
+🌐 Working in applying Simulation-Based Inference (SBI) to seismic data for safe Carbon Capture & Storage (CCS)
+
 🌠 2026 Summer project: [Model-Independent Cosmology in the Era of Precision Data](https://www.royalholloway.ac.uk/research-and-education/departments-and-schools/physics/physics-events/events-archive/2025-10-29-particle-physics-and-astronomy-seminar-model-independent-cosmology-in-the-era-of-precision-data/) 
 
 🔭 MSc in Astrophysics from QMUL
